@@ -6,6 +6,9 @@ Project name: RIX --- Spending Analyzer
 Development platform: Base44
 Project status: Prototype
 Important: RIX is presented as a prototype. Features and integrations should only be described as working when they have been implemented and tested in the deployed version. This README does not claim that RIX currently connects to bank accounts or processes real UPI payments.
+Payment capture happens on the backend, so the client secret is never exposed in the browser.
+License
+Released under the MIT License, an OSI-approved open source license.
 Table of Contents
 About the Project
 Problem Statement
